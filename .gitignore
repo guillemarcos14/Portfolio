@@ -1,0 +1,20 @@
+# Locally supplied third-party template and optional personal media
+/reference/
+/local-media/
+# Generated website, deployment bundles and local evidence
+/site/
+/output/
+/tmp/
+/backups/
+/node_modules/
+/.venv/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

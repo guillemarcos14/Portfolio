@@ -1,0 +1,101 @@
+<article id="civitas-case" aria-labelledby="civitas-title">
+  <header class="civitas-intro">
+    <h1 id="civitas-title">Civitas AI</h1>
+    <p class="civitas-subtitle">Desarrollo de una plataforma de asistentes para administradores de fincas</p>
+    <p>Partí de tareas que veía repetirse en la administración de fincas: responder correos, preparar informes y resolver consultas legales o fiscales. Construí un prototipo conversacional y lo fui ampliando con acceso de usuarios, conversaciones por agente y una interfaz personalizable.</p>
+    <p>El desarrollo pasó de un primer agente funcional a una plataforma con cuatro áreas de asistencia. Aquí explico las funciones que publiqué durante su construcción, las decisiones de interfaz y los flujos que se pueden observar en las capturas reales.</p>
+    <nav aria-label="Contenido de Civitas AI">
+      <a href="#civitas-development">Desarrollo</a>
+      <a href="#civitas-agents">Agentes</a>
+      <a href="#civitas-workflow">Workflow</a>
+      <a href="#civitas-demo">Capturas reales</a>
+      <a href="#civitas-evolution">Evolución</a>
+    </nav>
+  </header>
+
+  <section id="civitas-development" aria-labelledby="civitas-development-title">
+    <h2 id="civitas-development-title">Qué desarrollé</h2>
+    <h3>Acceso con Firebase Authentication</h3>
+    <p>Integré Firebase Auth en el acceso de la plataforma y separé las pantallas públicas de inicio de sesión y registro del espacio privado de agentes. La pantalla de entrada utiliza correo electrónico y contraseña. El área de trabajo reúne los agentes y las conversaciones del usuario.</p>
+    <p>Esta separación define dos recorridos distintos: entrar o crear una cuenta, y trabajar con los asistentes una vez identificado. En el avance dedicado a esta parte también documenté un historial privado por usuario y la continuidad de las conversaciones por agente.</p>
+    <h3>Historial por usuario y conversaciones por agente</h3>
+    <p>Organicé la experiencia alrededor de tres elementos: la persona que accede, el agente con el que trabaja y el hilo de conversación. El historial permite distinguir las consultas y volver a ellas desde la barra lateral. Cada chat muestra el icono de su agente y un título generado automáticamente para reconocerlo sin abrirlo.</p>
+    <p>Trabajé en mantener la continuidad dentro del hilo para que una nueva intervención no obligase a empezar de cero. Esta continuidad de conversación es una función publicada del prototipo. La memoria persistente entre sesiones aparecía después como un siguiente paso de la beta, por lo que no la presento aquí como una capacidad ya terminada.</p>
+    <h3>Interfaz de trabajo y personalización</h3>
+    <p>La interfaz combina una barra lateral con los agentes y el historial, un área central de mensajes y un campo para escribir una consulta o aportar contexto. En la beta 1.3 incorporé temas de color y personalización por página. Las capturas muestran tanto el chat como la evolución visual de la pantalla de entrada.</p>
+  </section>
+
+  <section id="civitas-agents" aria-labelledby="civitas-agents-title">
+    <h2 id="civitas-agents-title">Cuatro áreas de asistencia</h2>
+    <p>El primer avance funcional dio paso al diseño de una red de agentes especializados. Los cuatro nombres aparecen en la navegación del prototipo. La separación permite escoger el ámbito de trabajo antes de iniciar una conversación.</p>
+    <div class="civitas-table-wrap">
+      <table>
+        <caption>Organización de los agentes en la interfaz</caption>
+        <thead><tr><th scope="col">Agente</th><th scope="col">Ámbito</th><th scope="col">Trabajo planteado</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">ClientGPT</th><td>Comunicación</td><td>Preparar mensajes y correos para clientes a partir de la situación descrita.</td></tr>
+          <tr><th scope="row">LegalGPT</th><td>Consultas legales</td><td>Orientar la conversación hacia cuestiones legales del trabajo de administración.</td></tr>
+          <tr><th scope="row">InformeGPT</th><td>Informes</td><td>Ayudar a estructurar información para la elaboración de informes.</td></tr>
+          <tr><th scope="row">FiscalGPT</th><td>Consultas fiscales</td><td>Separar las cuestiones fiscales de las conversaciones de otros ámbitos.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>La demostración visual más concreta es una conversación con ClientGPT. El usuario describe un expediente detenido por falta de documentación y solicita un correo. El asistente prepara un borrador con asunto, explicación del estado, documentación pendiente y una petición de respuesta.</p>
+  </section>
+
+  <section id="civitas-workflow" aria-labelledby="civitas-workflow-title">
+    <h2 id="civitas-workflow-title">Workflow de una consulta</h2>
+    <p>Este recorrido resume el comportamiento mostrado en el prototipo. Describe el flujo de uso, no un envío automático de correos ni una ejecución de acciones sobre sistemas externos.</p>
+    <ol class="civitas-workflow">
+      <li><strong>Acceso.</strong> El usuario entra mediante la pantalla de autenticación y pasa al área privada.</li>
+      <li><strong>Selección del agente.</strong> Escoge el área de asistencia desde la barra lateral, por ejemplo ClientGPT para preparar una comunicación.</li>
+      <li><strong>Consulta y contexto.</strong> Describe la tarea y aporta la información necesaria en el campo de mensaje.</li>
+      <li><strong>Respuesta y revisión.</strong> El asistente devuelve una propuesta dentro del chat. En el ejemplo publicado, el resultado es un borrador de correo que el administrador puede revisar.</li>
+      <li><strong>Continuidad.</strong> La conversación se mantiene en un hilo identificado por agente y título, accesible desde el historial del usuario.</li>
+    </ol>
+    <div class="civitas-flow" role="img" aria-label="Acceso de usuario, selección del agente, consulta con contexto, respuesta y continuación del hilo">
+      <span>Usuario</span><span aria-hidden="true">→</span><span>Agente</span><span aria-hidden="true">→</span><span>Consulta + contexto</span><span aria-hidden="true">→</span><span>Respuesta</span><span aria-hidden="true">→</span><span>Historial</span>
+    </div>
+  </section>
+
+  <section id="civitas-demo" aria-labelledby="civitas-demo-title">
+    <h2 id="civitas-demo-title">Capturas reales del desarrollo</h2>
+    <p>Estas imágenes proceden de mis publicaciones de desarrollo. Muestran versiones del producto, a diferencia de las ilustraciones conceptuales utilizadas en la portada del portfolio.</p>
+    <figure>
+      <a href="/civitas/conversation.jpg" target="_blank" rel="noopener" aria-label="Abrir captura completa del chat de Civitas AI"><img src="/civitas/conversation.jpg" width="800" height="382" loading="lazy" alt="Prototipo con ClientGPT, LegalGPT, InformeGPT y FiscalGPT, historial lateral y un borrador de correo en el chat"></a>
+      <figcaption>Conversación con ClientGPT. A la izquierda aparecen los cuatro agentes y los hilos de chat. El área central muestra la consulta y el borrador de respuesta.</figcaption>
+    </figure>
+    <figure>
+      <a href="/civitas/access.jpg" target="_blank" rel="noopener" aria-label="Abrir captura completa de la pantalla de acceso"><img src="/civitas/access.jpg" width="800" height="382" loading="lazy" alt="Pantalla de acceso del prototipo con campos de correo y contraseña y botones de inicio de sesión y registro"></a>
+      <figcaption>Pantalla pública de acceso y registro. El avance publicado junto a esta captura documenta la integración de Firebase Auth y la separación del espacio privado.</figcaption>
+    </figure>
+    <figure>
+      <a href="/civitas/beta-1-3.jpg" target="_blank" rel="noopener" aria-label="Abrir captura completa de la beta 1.3"><img src="/civitas/beta-1-3.jpg" width="800" height="450" loading="lazy" alt="Pantalla de entrada de la beta 1.3 con un tema cálido naranja y acceso al registro"></a>
+      <figcaption>Evolución visual en la beta 1.3. La publicación muestra variantes de color y explica la personalización de cada página.</figcaption>
+    </figure>
+  </section>
+
+  <section id="civitas-evolution" aria-labelledby="civitas-evolution-title">
+    <h2 id="civitas-evolution-title">Evolución del prototipo</h2>
+    <dl class="civitas-releases">
+      <dt>Primer agente funcional</dt><dd>Construcción de la primera versión conversacional y definición de cuatro áreas de asistencia para administración de fincas.</dd>
+      <dt>Continuidad y organización del chat</dt><dd>Conversaciones con continuidad, iconos por agente y títulos automáticos para identificar los hilos.</dd>
+      <dt>Acceso de usuarios</dt><dd>Firebase Auth, separación de vistas públicas y privadas e historial privado por usuario.</dd>
+      <dt>Beta 1.3</dt><dd>Personalización de colores por página. La unificación de agentes se describía como trabajo en curso. El backend para llamadas API, la memoria entre sesiones y las primeras pruebas cerradas con administradores se anunciaban como siguientes pasos.</dd>
+    </dl>
+    <h3>Lo que demuestra esta fase</h3>
+    <p>La muestra documenta el paso de una idea sectorial a un prototipo funcional con autenticación, interfaz conversacional e historial. También permite seguir las decisiones de producto: dividir la asistencia por áreas, facilitar la recuperación de consultas y personalizar el entorno de trabajo.</p>
+    <p>No atribuyo a esta fase las funciones anunciadas como pendientes ni cifras de ahorro de tiempo que las publicaciones no miden.</p>
+  </section>
+
+  <section id="civitas-sources" aria-labelledby="civitas-sources-title">
+    <h2 id="civitas-sources-title">Documentación del desarrollo</h2>
+    <p>La descripción y las capturas se apoyan en mis avances publicados sobre el primer agente, la continuidad de las conversaciones, el acceso con Firebase Auth y la beta 1.3.</p>
+    <p><a href="https://www.linkedin.com/in/guillem-arcos-gonzalez-97092a178/recent-activity/all/" target="_blank" rel="noopener">Consultar las publicaciones originales en LinkedIn</a></p>
+    <details>
+      <summary>Alcance de la documentación técnica</summary>
+      <p>Firebase Auth es la tecnología identificada expresamente en estos avances. Las publicaciones no incluyen el repositorio, fragmentos de código fuente ni el detalle completo de lenguajes, proveedor del modelo y almacenamiento. Por eso esta página demuestra el desarrollo con funcionalidades documentadas y capturas reales, sin presentar código reconstruido como si fuese el original.</p>
+    </details>
+  </section>
+  <footer class="civitas-footer"><a href="/home">Volver a Inicio</a><a href="mailto:guillemarcos23@gmail.com">Hablar sobre el proyecto</a></footer>
+</article>

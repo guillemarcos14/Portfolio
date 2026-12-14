@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/guillemarcos14/Anonymizer",
+  "readme": "https://github.com/guillemarcos14/Anonymizer/blob/main/README.md",
+  "reviewed": "2026-11-15",
+  "version": "0.3.0 pre-release",
+  "screenshots": {
+    "revision.jpg": "https://raw.githubusercontent.com/guillemarcos14/Anonymizer/main/docs/images/anonimizar-revision.jpg",
+    "configuracion.jpg": "https://raw.githubusercontent.com/guillemarcos14/Anonymizer/main/docs/images/anonimizar-configuracion.jpg"
+  },
+  "note": "Actual Spanish-language interface; example data is fictional. Human review required."
+}

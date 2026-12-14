@@ -1,0 +1,19 @@
+{
+  "name": "guillem-arcos-personal-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The open-source customization layer behind Guillem Arcos's Windows 98 inspired portfolio.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "python scripts/build.py",
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "check": "python scripts/check.py",
+    "test": "node --test tests/*.test.mjs",
+    "package:pages": "python scripts/prepare-pages.py"
+  },
+  "repository": { "type": "git", "url": "https://github.com/guillemarcos14/Personal-Website.git" },
+  "homepage": "https://guillemarcos.com"
+}

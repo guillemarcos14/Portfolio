@@ -1,0 +1,64 @@
+/* Detailed Civitas case study inside the existing Windows-style window. */
+main[data-civitas-case] { display: block !important; }
+main[data-civitas-case] > :not(#civitas-case) { display: none !important; }
+#civitas-case {
+  --case-paper: #fffdf5;
+  --case-ink: #20251f;
+  --case-rule: #a6ad9e;
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 28px 32px 32px;
+  background: var(--case-paper);
+  color: var(--case-ink);
+  border: 1px solid gray;
+  font: 17px/1.5 Georgia, serif;
+  overflow-wrap: break-word;
+}
+#civitas-case * { box-sizing: border-box; }
+#civitas-case h1 { margin: 0 0 8px; font: bold 28px/1.2 Inter, sans-serif; }
+#civitas-case h2 { margin: 0 0 18px; font: bold 24px/1.25 Inter, sans-serif; }
+#civitas-case h3 { margin: 24px 0 8px; font: bold 18px/1.35 Georgia, serif; }
+#civitas-case p { margin: 0 0 16px; max-width: 72ch; }
+#civitas-case .civitas-subtitle { font: 20px/1.3 'W95FA Regular', sans-serif; margin-bottom: 20px; }
+#civitas-case section { margin-top: 36px; padding-top: 26px; border-top: 1px solid var(--case-rule); scroll-margin-top: 16px; }
+#civitas-case nav, #civitas-case .civitas-footer { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+#civitas-case nav a, #civitas-case .civitas-footer a {
+  padding: 6px 10px;
+  background: silver;
+  border: 2px solid;
+  border-color: white #555 #555 white;
+  font: 17px/1.2 'W95FA Regular', sans-serif;
+  color: black;
+  text-decoration: none;
+}
+#civitas-case nav a:active, #civitas-case .civitas-footer a:active { border-color: #555 white white #555; }
+#civitas-case a { color: navy; text-decoration: underline; }
+#civitas-case a:focus-visible, #civitas-case summary:focus-visible { outline: 2px solid navy; outline-offset: 3px; }
+#civitas-case .civitas-table-wrap { overflow-x: auto; margin: 20px 0; }
+#civitas-case table { border-collapse: collapse; width: 100%; font-size: 16px; }
+#civitas-case caption { text-align: left; font-style: italic; margin-bottom: 8px; }
+#civitas-case th, #civitas-case td { border: 1px solid var(--case-rule); padding: 10px 12px; text-align: left; vertical-align: top; }
+#civitas-case thead { background: #e2e7db; }
+#civitas-case tbody th { white-space: nowrap; }
+#civitas-case ol { margin: 18px 0; padding-left: 24px; }
+#civitas-case li { margin-bottom: 14px; padding-left: 4px; }
+#civitas-case .civitas-flow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; border: 1px solid gray; background: #eef0e6; padding: 16px; font: 17px/1.4 'W95FA Regular', sans-serif; }
+#civitas-case .civitas-flow span:nth-child(odd) { padding: 4px 8px; border: 1px solid var(--case-rule); background: var(--case-paper); }
+#civitas-case figure { margin: 28px 0; }
+#civitas-case figure a { display: block; border: 1px solid gray; }
+#civitas-case figure img { display: block; width: 100%; height: auto; }
+#civitas-case figcaption { font: 15px/1.45 Georgia, serif; margin-top: 8px; }
+#civitas-case dt { font-weight: bold; margin-top: 18px; }
+#civitas-case dd { margin: 6px 0 0; }
+#civitas-case details { border: 1px solid gray; padding: 12px 14px; background: #eef0e6; }
+#civitas-case summary { cursor: pointer; font: 18px/1.3 'W95FA Regular', sans-serif; }
+#civitas-case details p { margin: 14px 0 0; }
+#civitas-case ::selection { background: navy; color: white; }
+@media (max-width: 809px) {
+  #civitas-case { padding: 22px 18px; font-size: 16px; }
+  #civitas-case h1 { font-size: 26px; }
+  #civitas-case h2 { font-size: 22px; }
+  #civitas-case th, #civitas-case td { padding: 8px; font-size: 14px; }
+  #civitas-case nav a, #civitas-case .civitas-footer a { min-height: 38px; display: flex; align-items: center; }
+}
