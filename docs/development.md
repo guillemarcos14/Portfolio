@@ -10,8 +10,8 @@ requires an authorized local reference kit; it is not downloaded automatically.
 Use Node.js 22 or later, Python 3.11 or later and Git. There are no npm dependencies.
 
 ```sh
-git clone https://github.com/guillemarcos14/Personal-Website.git
-cd Personal-Website
+git clone https://github.com/guillemarcos14/Portfolio.git
+cd Portfolio
 python -m pip install -r requirements.txt
 npm run check
 npm test

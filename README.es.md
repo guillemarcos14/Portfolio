@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Personal Website
+# Portfolio
 
 **Un portfolio que puedes explorar como un escritorio de Windows 98.**
 
@@ -13,7 +13,7 @@ una interfaz de escritorio nostálgica.
 **[Explorar la web →](https://guillemarcos.com)**
 
 [![Web publicada](https://img.shields.io/badge/web-guillemarcos.com-008080)](https://guillemarcos.com)
-[![Comprobaciones](https://github.com/guillemarcos14/Personal-Website/actions/workflows/ci.yml/badge.svg)](https://github.com/guillemarcos14/Personal-Website/actions/workflows/ci.yml)
+[![Comprobaciones](https://github.com/guillemarcos14/Portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/guillemarcos14/Portfolio/actions/workflows/ci.yml)
 [![Licencia del código: MIT](https://img.shields.io/badge/código-MIT-000080)](LICENSE)
 
 </div>
@@ -76,8 +76,8 @@ documentación privada del espacio de trabajo original.
 **Requisitos:** Node.js 22+ y Python 3.11+. No hacen falta paquetes npm.
 
 ```sh
-git clone https://github.com/guillemarcos14/Personal-Website.git
-cd Personal-Website
+git clone https://github.com/guillemarcos14/Portfolio.git
+cd Portfolio
 npm run check
 npm test
 ```

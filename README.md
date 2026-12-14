@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Personal Website
+# Portfolio
 
 **A portfolio you can explore like a Windows 98 desktop.**
 
@@ -12,7 +12,7 @@ professional basketball career, presented through a nostalgic desktop interface.
 **[Explore the live website →](https://guillemarcos.com)**
 
 [![Live website](https://img.shields.io/badge/website-guillemarcos.com-008080)](https://guillemarcos.com)
-[![Source checks](https://github.com/guillemarcos14/Personal-Website/actions/workflows/ci.yml/badge.svg)](https://github.com/guillemarcos14/Personal-Website/actions/workflows/ci.yml)
+[![Source checks](https://github.com/guillemarcos14/Portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/guillemarcos14/Portfolio/actions/workflows/ci.yml)
 [![Code license: MIT](https://img.shields.io/badge/code-MIT-000080)](LICENSE)
 
 [Features](#explore-the-portfolio) · [Screenshots](#a-closer-look) · [Development](docs/development.md) · [Architecture](docs/architecture.md)
@@ -78,8 +78,8 @@ personal documents are not part of this repository.
 **Requirements:** Node.js 22+ and Python 3.11+. No npm packages are required.
 
 ```sh
-git clone https://github.com/guillemarcos14/Personal-Website.git
-cd Personal-Website
+git clone https://github.com/guillemarcos14/Portfolio.git
+cd Portfolio
 npm run check
 npm test
 ```
